@@ -12,7 +12,8 @@ app.use(express.urlencoded({extended:true}))
 app.use(express.json())
 app.use(cors())
 
-const UserRouter=require("./routes/user.routes")
+const UserRouter=require("./routes/user.routes");
+const connectDB = require('./database/connectDB');
 app.use("/api/v1",UserRouter)
 
 const URI=process.env.DB_URI
